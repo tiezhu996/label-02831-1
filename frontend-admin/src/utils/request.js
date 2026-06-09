@@ -15,15 +15,16 @@
 import axios from 'axios'
 import { ElMessage } from 'element-plus'
 import { useUserStore } from '@/stores/user'
+import config from '@/config'
 
 /**
  * 创建 Axios 实例
- * baseURL: API 基础路径，待后端确定后修改
- * timeout: 请求超时时间（毫秒）
+ * baseURL: API 基础路径（从环境变量读取）
+ * timeout: 请求超时时间（毫秒，从环境变量读取）
  */
 const request = axios.create({
-  baseURL: '/api',
-  timeout: 15000,
+  baseURL: config.apiBaseUrl,
+  timeout: config.apiTimeout,
   headers: {
     'Content-Type': 'application/json'
   }

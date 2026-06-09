@@ -27,8 +27,7 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# Environment
-.env
+# Environment - 仅忽略个人本地覆盖文件
 .env.local
 .env.*.local
 
