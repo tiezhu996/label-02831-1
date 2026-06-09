@@ -7,6 +7,11 @@ services:
     ports:
       - "8081:80"
     restart: unless-stopped
+    environment:
+      # 线上后端地址，可通过宿主机 .env 或 CI 变量覆盖
+      BACKEND_UPSTREAM: ${BACKEND_UPSTREAM:-http://backend:8080}
+      # 限制 nginx:alpine 入口的 envsubst 只替换该变量，避免误伤 $host 等 nginx 变量
+      NGINX_ENVSUBST_FILTER: "^BACKEND_UPSTREAM$$"
     networks:
       - pet-network
 
