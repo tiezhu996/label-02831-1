@@ -3,12 +3,18 @@ services:
     build:
       context: ./frontend-admin
       dockerfile: Dockerfile
+      args:
+        # 构建时传入后端地址，不传则使用 Dockerfile 中的默认值
+        - BACKEND_URL=${BACKEND_URL:-http://backend:8080}
     container_name: pet-management-frontend
     ports:
       - "8081:80"
     restart: unless-stopped
     networks:
       - pet-network
+    # 也可运行时覆盖（优先级高于构建参数）
+    # environment:
+    #   - BACKEND_URL=http://your-prod-backend:8080
 
 networks:
   pet-network:
