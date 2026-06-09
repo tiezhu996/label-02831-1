@@ -1,0 +1,64 @@
+// 主题色 - 宠物主题温暖色调
+$primary-color: #6366F1;
+$primary-light: #818CF8;
+$primary-dark: #4F46E5;
+$success-color: #10B981;
+$warning-color: #F59E0B;
+$danger-color: #EF4444;
+$info-color: #6B7280;
+
+// 文字颜色
+$text-primary: #1F2937;
+$text-regular: #4B5563;
+$text-secondary: #9CA3AF;
+$text-placeholder: #D1D5DB;
+
+// 背景色
+$bg-color: #F3F4F6;
+$bg-white: #FFFFFF;
+$bg-light: #F9FAFB;
+$bg-dark: #E5E7EB;
+
+// 边框
+$border-color: #E5E7EB;
+$border-light: #F3F4F6;
+$border-radius: 12px;
+$border-radius-small: 8px;
+$border-radius-large: 16px;
+$border-radius-xl: 24px;
+
+// 阴影 - 更柔和的阴影
+$shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+$shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+$shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+$shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+$shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+
+// 间距
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+$spacing-2xl: 48px;
+
+// 字体大小
+$font-size-xs: 12px;
+$font-size-sm: 13px;
+$font-size-base: 14px;
+$font-size-md: 16px;
+$font-size-lg: 18px;
+$font-size-xl: 20px;
+$font-size-2xl: 24px;
+$font-size-3xl: 30px;
+
+// 过渡
+$transition-fast: all 0.15s ease;
+$transition-base: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+$transition-slow: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+
+// 渐变
+$gradient-primary: linear-gradient(135deg, $primary-color 0%, $primary-light 100%);
+$gradient-warm: linear-gradient(135deg, #F59E0B 0%, #EF4444 100%);
+$gradient-cool: linear-gradient(135deg, #6366F1 0%, #8B5CF6 100%);
+$gradient-nature: linear-gradient(135deg, #10B981 0%, #3B82F6 100%);

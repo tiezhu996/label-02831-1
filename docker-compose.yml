@@ -1,0 +1,15 @@
+services:
+  frontend-admin:
+    build:
+      context: ./frontend-admin
+      dockerfile: Dockerfile
+    container_name: pet-management-frontend
+    ports:
+      - "8081:80"
+    restart: unless-stopped
+    networks:
+      - pet-network
+
+networks:
+  pet-network:
+    driver: bridge
