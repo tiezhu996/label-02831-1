@@ -4,8 +4,9 @@
   "description": "宠物管理系统前端应用",
   "type": "module",
   "scripts": {
-    "dev": "vite --port 8081",
-    "build": "vite build",
+    "dev": "vite --mode development --port 8081",
+    "build": "vite build --mode production",
+    "build:dev": "vite build --mode development",
     "preview": "vite preview",
     "test": "vitest",
     "test:run": "vitest run",

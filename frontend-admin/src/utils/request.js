@@ -18,11 +18,11 @@ import { useUserStore } from '@/stores/user'
 
 /**
  * 创建 Axios 实例
- * baseURL: API 基础路径，待后端确定后修改
+ * baseURL: API 基础路径，通过环境变量配置
  * timeout: 请求超时时间（毫秒）
  */
 const request = axios.create({
-  baseURL: '/api',
+  baseURL: import.meta.env.VITE_API_BASE_URL || '/api',
   timeout: 15000,
   headers: {
     'Content-Type': 'application/json'
