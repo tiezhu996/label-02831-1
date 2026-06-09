@@ -6,6 +6,8 @@ services:
     container_name: pet-management-frontend
     ports:
       - "8081:80"
+    environment:
+      - NGINX_API_PROXY_PASS=${NGINX_API_PROXY_PASS}
     restart: unless-stopped
     networks:
       - pet-network
